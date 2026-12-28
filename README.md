@@ -36,6 +36,8 @@ A realistic snowboard and ski game for PC. Every picture on this page, banner in
 
 Scripts for ESX and QBCore, from boss menus to job creators.
 
+**Free to use:** [devcore_bossmenu_lite](https://github.com/veyzzdevv/devcore_bossmenu_lite), a boss menu for ESX Legacy with its source code.
+
 - The server checks every action, so players can't cheat money or ranks through the menu.
 - Interfaces in React, easy to restyle.
 - Framework code sits in one place, so moving between ESX and QBCore doesn't mean a rewrite.
