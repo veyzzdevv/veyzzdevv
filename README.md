@@ -34,13 +34,14 @@ A realistic snowboard and ski game for PC. Every picture on this page, banner in
 
 ## FiveM
 
-Scripts for ESX and QBCore, from boss menus to job creators.
+Scripts for ESX and QBCore, from boss menus to job creators. The server checks every action, so players can't cheat money or ranks through the menu.
 
-**Free to use:** [devcore_bossmenu_lite](https://github.com/veyzzdevv/devcore_bossmenu_lite), a boss menu for ESX Legacy with its source code.
+My larger scripts also have:
 
-- The server checks every action, so players can't cheat money or ranks through the menu.
 - Interfaces in React, easy to restyle.
-- Framework code sits in one place, so moving between ESX and QBCore doesn't mean a rewrite.
+- Framework code in one place, so moving between ESX and QBCore doesn't mean a rewrite.
+
+**Free to use:** [devcore_bossmenu_lite](https://github.com/veyzzdevv/devcore_bossmenu_lite), a smaller boss menu for ESX Legacy in Lua and plain JavaScript, with its source code.
 
 ## Tools
 
